@@ -128,7 +128,7 @@ After both projects are live, update the backend `CORS_ORIGINS` value to the fin
 
 ## Form Links
 
-- GitHub Repository Link: `PENDING - this will be filled after GitHub push`
+- GitHub Repository Link: https://github.com/sainsg333/ims-inventory-order-management
 - Backend Docker Hub Image Link: `PENDING - requires Docker Hub credentials`
 - Frontend Hosted URL: `PENDING - deploy the frontend Vercel project from /frontend`
 - Backend API Hosted URL: `PENDING - deploy the backend Vercel project from /backend`
